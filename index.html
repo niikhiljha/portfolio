@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nikhil Kumar Jha — Software Engineer | Backend, GenAI & Distributed Systems</title>
+<meta name="description" content="Nikhil Kumar Jha, Software Engineer from Delhi, India. Graph RAG, multi-agent systems, FastAPI, LangGraph, MCP, AWS. Creator of Zindagi AI and NexusGraph Studio.">
+<meta property="og:title" content="Nikhil Kumar Jha — Software Engineer">
+<meta property="og:description" content="I build backend and GenAI systems that survive production.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◈</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#05060f;--panel:rgba(255,255,255,.045);--line:rgba(255,255,255,.09);--text:#eef0ff;--muted:#9aa3c7;--a1:#7c5cff;--a2:#00e5ff;--a3:#ff5ca8}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;overflow-x:hidden;line-height:1.6}
+::selection{background:var(--a1);color:#fff}
+#bg3d{position:fixed;inset:0;z-index:0;pointer-events:none}
+.glow{position:fixed;width:60vw;height:60vw;border-radius:50%;filter:blur(120px);opacity:.28;z-index:0;pointer-events:none}
+.g1{background:#4b2fd6;top:-20vw;right:-15vw}.g2{background:#005f73;bottom:-25vw;left:-15vw}
+main,header,footer{position:relative;z-index:2}
+header{position:fixed;top:0;left:0;right:0;z-index:10;backdrop-filter:blur(14px);background:rgba(5,6,15,.55);border-bottom:1px solid var(--line)}
+nav{max-width:1180px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:14px 22px;gap:14px}
+.logo{font-weight:900;letter-spacing:.5px;font-size:1.05rem;color:var(--text);text-decoration:none}
+.logo span{background:linear-gradient(90deg,var(--a2),var(--a1),var(--a3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.navlinks{display:flex;gap:22px}
+.navlinks a{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:600}
+.navlinks a:hover{color:#fff}
+@media(max-width:640px){.navlinks a:not(:last-child){display:none}}
+.wrap{max-width:1180px;margin:auto;padding:0 22px}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:130px 0 70px}
+.badge{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);background:var(--panel);padding:7px 15px;border-radius:99px;font-size:.85rem;font-weight:600;width:fit-content}
+.dot{width:9px;height:9px;border-radius:50%;background:#2dff8f;box-shadow:0 0 12px #2dff8f;animation:pulse 1.8s infinite}
+@keyframes pulse{50%{opacity:.35}}
+h1{font-size:clamp(2.7rem,8.5vw,6.2rem);line-height:1.02;font-weight:900;letter-spacing:-.02em;margin:26px 0 8px}
+.grad{background:linear-gradient(92deg,var(--a2),var(--a1) 55%,var(--a3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font-size:clamp(1.15rem,3.4vw,1.7rem);font-weight:700;color:#cfd6ff}
+.role .typed{color:var(--a2);font-family:'JetBrains Mono',monospace}
+.cursor{display:inline-block;width:3px;height:1em;background:var(--a2);vertical-align:-.12em;animation:pulse .8s infinite}
+.sub{color:var(--muted);max-width:640px;margin:20px 0 34px;font-size:1.06rem}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 28px;border-radius:14px;font-weight:700;text-decoration:none;transition:.25s;font-size:.98rem}
+.btn-p{background:linear-gradient(92deg,var(--a1),#5a3df0);color:#fff;box-shadow:0 10px 34px rgba(124,92,255,.45)}
+.btn-p:hover{transform:translateY(-3px);box-shadow:0 16px 42px rgba(124,92,255,.6)}
+.btn-g{border:1px solid var(--line);background:var(--panel);color:var(--text)}
+.btn-g:hover{transform:translateY(-3px);border-color:var(--a2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:64px}
+.stat{border:1px solid var(--line);background:var(--panel);border-radius:18px;padding:20px;backdrop-filter:blur(8px)}
+.stat b{font-size:1.9rem;font-weight:900;display:block;background:linear-gradient(90deg,#fff,#b9c4ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{color:var(--muted);font-size:.86rem;font-weight:600}
+section{padding:96px 0}
+.kicker{font-family:'JetBrains Mono',monospace;color:var(--a2);font-size:.88rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+h2{font-size:clamp(2rem,5.5vw,3.1rem);font-weight:900;letter-spacing:-.02em;margin:10px 0 16px}
+.lead{color:var(--muted);max-width:720px;font-size:1.05rem}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+.about-grid{display:grid;grid-template-columns:1fr;gap:34px;margin-top:40px}
+@media(min-width:860px){.about-grid{grid-template-columns:280px 1fr}}
+.avatar-card{border:1px solid var(--line);background:var(--panel);border-radius:24px;padding:28px;text-align:center;backdrop-filter:blur(8px)}
+.avatar{width:132px;height:132px;border-radius:50%;object-fit:cover;border:3px solid transparent;background:linear-gradient(var(--bg),var(--bg)) padding-box,linear-gradient(135deg,var(--a2),var(--a1),var(--a3)) border-box}
+.avatar-card h3{margin:16px 0 4px;font-size:1.2rem}
+.avatar-card p{color:var(--muted);font-size:.92rem}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
+.chip{border:1px solid var(--line);background:var(--panel);padding:6px 14px;border-radius:99px;font-size:.84rem;font-weight:600;color:#cfd6ff}
+.projects{display:grid;grid-template-columns:1fr;gap:22px;margin-top:44px}
+@media(min-width:860px){.projects{grid-template-columns:1fr 1fr}}
+.card{border:1px solid var(--line);background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border-radius:24px;padding:32px;transition:.3s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-6px);border-color:rgba(124,92,255,.55);box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.card .icon{font-size:2rem}
+.card h3{font-size:1.55rem;font-weight:800;margin:12px 0 4px}
+.card .tag{color:var(--a2);font-weight:700;font-size:.92rem}
+.card p{color:var(--muted);margin:14px 0 18px}
+.card ul{list-style:none;color:#c9d1f5;font-size:.95rem;margin-bottom:22px}
+.card li{padding:5px 0 5px 24px;position:relative}
+.card li::before{content:"▸";position:absolute;left:2px;color:var(--a3);font-weight:800}
+.card .links{display:flex;gap:12px;flex-wrap:wrap}
+.card .links a{padding:11px 22px;border-radius:12px;font-weight:700;text-decoration:none;font-size:.92rem}
+.live{background:linear-gradient(92deg,var(--a2),#0099c4);color:#02141c}
+.code{border:1px solid var(--line);color:var(--text)}
+.skills{display:grid;grid-template-columns:1fr;gap:18px;margin-top:44px}
+@media(min-width:760px){.skills{grid-template-columns:1fr 1fr}}
+.skill{border:1px solid var(--line);background:var(--panel);border-radius:20px;padding:26px}
+.skill h3{font-size:1.05rem;margin-bottom:14px}
+.timeline{margin-top:44px;border-left:2px solid rgba(124,92,255,.4);padding-left:28px;display:grid;gap:36px}
+.job{position:relative}
+.job::before{content:"";position:absolute;left:-37px;top:6px;width:16px;height:16px;border-radius:50%;background:linear-gradient(135deg,var(--a2),var(--a1));box-shadow:0 0 16px rgba(124,92,255,.8)}
+.job h3{font-size:1.25rem;font-weight:800}
+.job .when{font-family:'JetBrains Mono',monospace;color:var(--a2);font-size:.86rem;font-weight:600}
+.job p{color:var(--muted);margin-top:8px;max-width:760px}
+.contact{text-align:center;padding:110px 0}
+.contact .lead{margin:0 auto 36px}
+footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:var(--muted);font-size:.9rem}
+.socials{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<canvas id="bg3d"></canvas>
+<div class="glow g1"></div><div class="glow g2"></div>
+
+<header><nav>
+<a class="logo" href="#top">NIKHIL<span>.</span>DEV</a>
+<div class="navlinks">
+<a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+</div>
+</nav></header>
+
+<main id="top">
+<div class="wrap hero">
+<div class="badge"><span class="dot"></span> Open to remote Software Engineer roles</div>
+<h1>Nikhil Kumar Jha<br><span class="grad">builds AI systems</span><br>that survive production.</h1>
+<div class="role">Software Engineer · <span class="typed" id="typed"></span><span class="cursor"></span></div>
+<p class="sub">Backend and GenAI engineer from Delhi, India. Graph RAG, multi-agent systems, distributed backends and cloud-native AI products — engineered end to end, measured, and shipped live.</p>
+<div class="cta">
+<a class="btn btn-p" href="#projects">See my work ↓</a>
+<a class="btn btn-g" href="https://github.com/niikhiljha/" target="_blank" rel="noopener">GitHub ↗</a>
+<a class="btn btn-g" href="https://www.linkedin.com/in/nikhil-jha-868379219" target="_blank" rel="noopener">LinkedIn ↗</a>
+</div>
+<div class="stats">
+<div class="stat"><b data-count="10" data-suffix="K+">0</b><span>users on production GenAI platform</span></div>
+<div class="stat"><b data-count="500" data-suffix="K+">0</b><span>requests served</span></div>
+<div class="stat"><b data-count="30" data-suffix="%">0</b><span>lower query latency</span></div>
+<div class="stat"><b data-count="99" data-suffix="%">0</b><span>platform uptime</span></div>
+</div>
+</div>
+
+<section id="about"><div class="wrap reveal">
+<div class="kicker">// about</div>
+<h2>Engineer first.<br>Demo never.</h2>
+<div class="about-grid">
+<div class="avatar-card">
+<img class="avatar" src="https://github.com/niikhiljha.png" alt="Nikhil Kumar Jha">
+<h3>Nikhil Kumar Jha</h3>
+<p>Software Engineer<br>Delhi, India · Remote-first</p>
+<div class="chips" style="justify-content:center"><span class="chip">SnowPro Core ❄️</span><span class="chip">B.Tech CSE (AI/ML)</span></div>
+</div>
+<div>
+<p class="lead">I work at the intersection of software, data and AI. My core is production Graph RAG and knowledge-graph systems, multi-agent orchestration with LangGraph and MCP, and the unglamorous engineering that keeps them alive: retrieval quality, observability, retries, caching, evaluation, cost and failure recovery.</p>
+<p class="lead" style="margin-top:16px">Every project below is live. Click it, use it, break it — that is the point. I ship complete systems: code, tests, deployment, documentation and a working demo.</p>
+<div class="chips">
+<span class="chip">Graph RAG</span><span class="chip">LangGraph</span><span class="chip">MCP</span><span class="chip">FastAPI</span><span class="chip">Spring Boot</span><span class="chip">AWS</span><span class="chip">Snowflake</span><span class="chip">Redis</span><span class="chip">Multi-Agent Systems</span>
+</div>
+</div>
+</div>
+</div></section>
+
+<section id="projects"><div class="wrap reveal">
+<div class="kicker">// featured work</div>
+<h2>Live products,<br>not screenshots.</h2>
+<div class="projects">
+<article class="card">
+<div class="icon">✦</div>
+<h3>Zindagi AI</h3>
+<div class="tag">A personal AI for everyone</div>
+<p>Clean Claude-style chat with natural English and Hinglish conversation, per-user memory that starts blank and learns only what each person shares, streaming replies, voice and file input — and downloadable PDF, Excel and Word files it creates itself.</p>
+<ul>
+<li>Per-account cloud sync — each visitor's chats stay their own</li>
+<li>Fast, short, human-like answers by default</li>
+<li>FastAPI backend, tests, Docker, CI, Vercel deployment</li>
+</ul>
+<div class="links">
+<a class="live" href="https://zindagi-ai.vercel.app/" target="_blank" rel="noopener">Live product ↗</a>
+<a class="code" href="https://github.com/niikhiljha/zindagi-ai" target="_blank" rel="noopener">Code ↗</a>
+</div>
+</article>
+<article class="card">
+<div class="icon">◈</div>
+<h3>NexusGraph Studio</h3>
+<div class="tag">Ask the graph. See the evidence.</div>
+<p>An inspectable Graph RAG intelligence lab: documents link to entities, expand through a knowledge graph, rerank hybrid evidence and produce cited answers with a complete retrieval trace.</p>
+<ul>
+<li>Paste your own document and query it immediately</li>
+<li>Planner → Retriever → Verifier → Writer agent workflow</li>
+<li>Golden-question eval: 100% title, entity &amp; citation recall</li>
+</ul>
+<div class="links">
+<a class="live" href="https://nexusgraph-ai.vercel.app/" target="_blank" rel="noopener">Live demo ↗</a>
+<a class="code" href="https://github.com/niikhiljha/nexusgraph-ai" target="_blank" rel="noopener">Code ↗</a>
+</div>
+</article>
+</div>
+</div></section>
+
+<section id="skills"><div class="wrap reveal">
+<div class="kicker">// stack</div>
+<h2>What I build with</h2>
+<div class="skills">
+<div class="skill"><h3>🤖 AI &amp; Information Retrieval</h3><div class="chips"><span class="chip">Generative AI</span><span class="chip">LLMs</span><span class="chip">Graph RAG</span><span class="chip">Knowledge Graphs</span><span class="chip">LangChain</span><span class="chip">LangGraph</span><span class="chip">MCP</span><span class="chip">Multi-Agent Systems</span></div></div>
+<div class="skill"><h3>⚙️ Backend &amp; Systems</h3><div class="chips"><span class="chip">Python</span><span class="chip">Java</span><span class="chip">FastAPI</span><span class="chip">Spring Boot</span><span class="chip">Distributed Systems</span><span class="chip">Microservices</span><span class="chip">REST APIs</span><span class="chip">Node.js</span><span class="chip">TypeScript</span></div></div>
+<div class="skill"><h3>☁️ Cloud &amp; Infrastructure</h3><div class="chips"><span class="chip">AWS EKS</span><span class="chip">EC2</span><span class="chip">S3</span><span class="chip">RDS</span><span class="chip">Neptune</span><span class="chip">Kubernetes</span><span class="chip">Docker</span><span class="chip">Redis</span><span class="chip">CI/CD</span></div></div>
+<div class="skill"><h3>🗄️ Data &amp; Storage</h3><div class="chips"><span class="chip">Snowflake</span><span class="chip">PostgreSQL</span><span class="chip">MySQL</span><span class="chip">MongoDB</span><span class="chip">Data Pipelines</span><span class="chip">ETL</span><span class="chip">Query Optimisation</span></div></div>
+</div>
+</div></section>
+
+<section id="experience"><div class="wrap reveal">
+<div class="kicker">// experience</div>
+<h2>Production impact</h2>
+<div class="timeline">
+<div class="job">
+<span class="when">SEP 2025 — PRESENT</span>
+<h3>Software Engineer</h3>
+<p>Contributed to the architecture and production delivery of an enterprise GenAI platform supporting 10K+ users and 500K+ requests. Built Graph RAG and knowledge-graph systems orchestrating 8+ agents and 13+ tools, cutting query latency 30%. FastAPI microservices on AWS with Redis caching reduced infrastructure cost 25%, with monitoring and high-availability practices holding 99% uptime.</p>
+</div>
+<div class="job">
+<span class="when">JUL 2025 — AUG 2025</span>
+<h3>Software Engineer (Contract)</h3>
+<p>Cut resume-parser processing time 80% (26s → 5s) through code optimisation, async orchestration and profiling. Built evaluation frameworks across 40+ resumes and added structured logging and instrumentation for production observability.</p>
+</div>
+<div class="job">
+<span class="when">2023 — 2025</span>
+<h3>Full Stack Developer (Internships)</h3>
+<p>Backend services in Python, Java and Spring Boot; REST API design across frontend and backend; SQL-driven workflows, optimised PL/SQL, and end-to-end feature delivery from requirement gathering to deployment.</p>
+</div>
+<div class="job">
+<span class="when">2021 — 2025</span>
+<h3>B.Tech, Computer Science (AI/ML)</h3>
+<p>SRM Institute of Science and Technology. SnowPro Core certified (Snowflake).</p>
+</div>
+</div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap reveal">
+<div class="kicker">// contact</div>
+<h2>Let's build something<br><span class="grad">that survives production.</span></h2>
+<p class="lead">Open to remote Software Engineer opportunities in backend, full-stack and GenAI. The fastest way to reach me:</p>
+<div class="socials">
+<a class="btn btn-p" href="mailto:nikhiljha2110@gmail.com">✉️ nikhiljha2110@gmail.com</a>
+<a class="btn btn-g" href="https://www.linkedin.com/in/nikhil-jha-868379219" target="_blank" rel="noopener">LinkedIn ↗</a>
+<a class="btn btn-g" href="https://github.com/niikhiljha/" target="_blank" rel="noopener">GitHub ↗</a>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">© 2026 Nikhil Kumar Jha · Software Engineer · Delhi, India · Built with Three.js, deployed on Vercel</div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+// ---- Typing roles ----
+(function(){
+  var roles=["Graph RAG Systems","Multi-Agent AI","FastAPI Backends","LangGraph + MCP","Distributed Systems"];
+  var el=document.getElementById('typed'),ri=0,ci=0,del=false;
+  function tick(){
+    var w=roles[ri];
+    el.textContent=w.slice(0,ci);
+    if(!del){ci++;if(ci>w.length){del=true;return setTimeout(tick,1600);}}
+    else{ci--;if(ci===0){del=false;ri=(ri+1)%roles.length;}}
+    setTimeout(tick,del?38:72);
+  }
+  tick();
+})();
+// ---- Scroll reveal + counters ----
+(function(){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  var cio=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(!e.isIntersecting)return;cio.unobserve(e.target);
+    var end=+e.target.dataset.count,suf=e.target.dataset.suffix,t0=performance.now();
+    (function step(t){var p=Math.min((t-t0)/1400,1);e.target.textContent=Math.round(end*(1-Math.pow(1-p,3)))+suf;if(p<1)requestAnimationFrame(step);})(t0);
+  });},{threshold:.4});
+  document.querySelectorAll('[data-count]').forEach(function(el){cio.observe(el);});
+})();
+// ---- Three.js hero: interactive knowledge-graph particle sphere ----
+(function(){
+  if(typeof THREE==='undefined')return;
+  var canvas=document.getElementById('bg3d');
+  var renderer=new THREE.WebGLRenderer({canvas:canvas,alpha:true,antialias:true});
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio,2));
+  var scene=new THREE.Scene();
+  var camera=new THREE.PerspectiveCamera(58,1,.1,100);
+  camera.position.z=15;
+  var group=new THREE.Group();scene.add(group);
+  var isMobile=window.innerWidth<700;
+  group.position.x=isMobile?0:4.6;
+  group.position.y=isMobile?3.4:0;
+  // particle sphere (knowledge graph nodes)
+  var N=isMobile?900:1600,pos=new Float32Array(N*3),col=new Float32Array(N*3);
+  var c1=new THREE.Color(0x00e5ff),c2=new THREE.Color(0x7c5cff),c3=new THREE.Color(0xff5ca8),tmp=new THREE.Color();
+  for(var i=0;i<N;i++){
+    var phi=Math.acos(2*Math.random()-1),th=Math.random()*Math.PI*2,r=4.4+Math.random()*.9;
+    pos[i*3]=r*Math.sin(phi)*Math.cos(th);pos[i*3+1]=r*Math.cos(phi);pos[i*3+2]=r*Math.sin(phi)*Math.sin(th);
+    tmp.copy(Math.random()<.5?c1:c2).lerp(c3,Math.random()*.45);
+    col[i*3]=tmp.r;col[i*3+1]=tmp.g;col[i*3+2]=tmp.b;
+  }
+  var geo=new THREE.BufferGeometry();
+  geo.setAttribute('position',new THREE.BufferAttribute(pos,3));
+  geo.setAttribute('color',new THREE.BufferAttribute(col,3));
+  var points=new THREE.Points(geo,new THREE.PointsMaterial({size:.055,vertexColors:true,transparent:true,opacity:.95,depthWrite:false}));
+  group.add(points);
+  // wireframe core
+  var core=new THREE.Mesh(new THREE.IcosahedronGeometry(2.55,1),
+    new THREE.MeshBasicMaterial({color:0x7c5cff,wireframe:true,transparent:true,opacity:.32}));
+  group.add(core);
+  var inner=new THREE.Mesh(new THREE.IcosahedronGeometry(1.35,0),
+    new THREE.MeshBasicMaterial({color:0x00e5ff,wireframe:true,transparent:true,opacity:.5}));
+  group.add(inner);
+  // orbit rings
+  [[5.6,0x00e5ff,.28],[6.3,0xff5ca8,.2]].forEach(function(cfg){
+    var ring=new THREE.Mesh(new THREE.TorusGeometry(cfg[0],.012,8,140),
+      new THREE.MeshBasicMaterial({color:cfg[1],transparent:true,opacity:cfg[2]}));
+    ring.rotation.x=Math.PI/2.4;group.add(ring);
+  });
+  // ambient starfield
+  var SN=700,sp=new Float32Array(SN*3);
+  for(var j=0;j<SN;j++){sp[j*3]=(Math.random()-.5)*46;sp[j*3+1]=(Math.random()-.5)*30;sp[j*3+2]=-6-Math.random()*14;}
+  var sgeo=new THREE.BufferGeometry();
+  sgeo.setAttribute('position',new THREE.BufferAttribute(sp,3));
+  scene.add(new THREE.Points(sgeo,new THREE.PointsMaterial({size:.05,color:0x8fa2ff,transparent:true,opacity:.65,depthWrite:false})));
+  var mx=0,my=0,tx=0,ty=0;
+  window.addEventListener('pointermove',function(e){
+    tx=(e.clientX/window.innerWidth-.5)*2;ty=(e.clientY/window.innerHeight-.5)*2;
+  },{passive:true});
+  function resize(){
+    renderer.setSize(window.innerWidth,window.innerHeight);
+    camera.aspect=window.innerWidth/window.innerHeight;camera.updateProjectionMatrix();
+    var m=window.innerWidth<700;
+    group.position.x=m?0:4.6;group.position.y=m?3.4:0;
+  }
+  window.addEventListener('resize',resize);resize();
+  var clock=new THREE.Clock();
+  (function animate(){
+    requestAnimationFrame(animate);
+    var t=clock.getElapsedTime();
+    mx+=(tx-mx)*.045;my+=(ty-my)*.045;
+    points.rotation.y=t*.07;points.rotation.x=Math.sin(t*.16)*.14;
+    core.rotation.y=-t*.14;core.rotation.x=t*.08;
+    inner.rotation.y=t*.3;inner.rotation.z=t*.18;
+    group.rotation.y=mx*.5;group.rotation.x=my*.34;
+    group.position.y=(window.innerWidth<700?3.4:0)+Math.sin(t*.8)*.22;
+    var sc=1+Math.max(0,1-window.scrollY/900)*0; // keep scale stable
+    group.scale.setScalar(sc);
+    canvas.style.opacity=Math.max(.16,1-window.scrollY/1400);
+    renderer.render(scene,camera);
+  })();
+})();
+</script>
+</body>
+</html>
