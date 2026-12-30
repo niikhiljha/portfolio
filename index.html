@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Nikhil Kumar Jha — Software Engineer</title>
-<meta name="description" content="Nikhil Kumar Jha, software engineer in Delhi. I build backend systems and AI products people actually use. Creator of Zindagi AI and NexusGraph Studio.">
+<meta name="description" content="Nikhil Kumar Jha, software engineer. I build backend systems and AI products people actually use. Creator of Zindagi AI and NexusGraph Studio.">
 <meta property="og:title" content="Nikhil Kumar Jha — Software Engineer">
-<meta property="og:description" content="I build things, ship them, and keep them running. Six live products below — click any of them.">
+<meta property="og:description" content="I build things, ship them, and keep them running. Ten live products below — click any of them.">
 <meta property="og:image" content="assets/profile.jpg">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='42' fill='%23ff4d2e'/><text x='50' y='66' font-size='52' font-family='Arial' font-weight='bold' text-anchor='middle' fill='white'>N</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -114,11 +114,47 @@ footer{border-top:1px solid var(--line);padding:30px 0 42px}
 .foot a{color:var(--ink);text-decoration:none;font-weight:600}
 .reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}
 .reveal.in{opacity:1;transform:none}
+
+/* --- spotlight upgrade --- */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--hot),var(--gold));z-index:60;box-shadow:0 0 14px rgba(255,77,46,.8)}
+#cursor-glow{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:1;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(255,77,46,.13),rgba(255,176,46,.05) 42%,transparent 68%);mix-blend-mode:screen}
+@media(hover:none){#cursor-glow{display:none}}
+.caret{display:inline-block;width:3px;height:1em;background:var(--gold);margin-left:5px;vertical-align:-.12em;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+h1 .thin{background:linear-gradient(90deg,transparent,var(--ink),transparent);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;animation:shine 5s ease-in-out infinite}
+@keyframes shine{0%,100%{background-position:120% 0}50%{background-position:-20% 0}}
+.hero>div:first-child>*{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero>div:first-child>*:nth-child(2){animation-delay:.08s}.hero>div:first-child>*:nth-child(3){animation-delay:.16s}
+.hero>div:first-child>*:nth-child(4){animation-delay:.24s}.hero>div:first-child>*:nth-child(5){animation-delay:.32s}
+.hero>div:first-child>*:nth-child(6){animation-delay:.4s}
+@keyframes rise{from{transform:translateY(36px)}to{transform:none}}
+.portrait{animation:rise 1s .25s cubic-bezier(.2,.7,.2,1) both}
+.portrait .frame::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.22) 48%,transparent 62%);transform:translateX(-130%);animation:sweep 4.6s ease-in-out infinite;pointer-events:none}
+@keyframes sweep{0%,55%{transform:translateX(-130%)}85%,100%{transform:translateX(130%)}}
+.marquee{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0;margin-top:10px;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marquee-track{display:flex;gap:28px;width:max-content;animation:scrollx 30s linear infinite;font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;font-size:1.05rem;color:var(--muted);white-space:nowrap}
+.marquee-track i{color:var(--hot);font-style:normal;font-size:.7rem;align-self:center}
+.marquee:hover .marquee-track{animation-play-state:paused}
+@keyframes scrollx{to{transform:translateX(-50%)}}
+.card{transition:border-color .3s,box-shadow .35s}
+.card:hover{box-shadow:0 30px 70px rgba(0,0,0,.55),0 0 0 1px rgba(255,176,46,.25),0 18px 50px rgba(255,77,46,.14)}
+.card h3,.card p,.card .tags,.card .go{transform:translateZ(28px)}
+.card .go{transition:color .25s,gap .25s}
+.card .go:hover{gap:14px}
+.btn{position:relative;overflow:hidden}
+.btn-main::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 65%);transform:translateX(-130%);transition:transform .6s}
+.btn-main:hover::after{transform:translateX(130%)}
+.sec-head h2{background:linear-gradient(92deg,var(--ink) 55%,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.tl{transition:transform .3s}.tl:hover{transform:translateX(8px)}
+.contact h2{text-shadow:0 0 60px rgba(255,77,46,.35)}
+@media(max-width:680px){.marquee-track{font-size:.95rem}.card{padding:26px}.card p{min-height:0}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 <canvas id="scene"></canvas>
+<div id="progress"></div>
+<div id="cursor-glow"></div>
 <div class="grain"></div>
 <header><nav>
 <a class="logo" href="#top">Nikhil<b>.</b>Jha</a>
@@ -133,20 +169,20 @@ footer{border-top:1px solid var(--line);padding:30px 0 42px}
 
 <div class="hero">
 <div>
-<div class="kicker">Delhi, India · Open to work</div>
+<div class="kicker">Software Engineer</div>
 <h1>NIKHIL<span class="thin">KUMAR</span>JHA<span class="hot">.</span></h1>
-<div class="role">Software Engineer — <span>backend &amp; AI products</span></div>
-<p class="lede">I don't just write code, I ship it. <strong>Six products of mine are live right now</strong> — a chat AI people talk to in Hindi, tools that catch broken AI answers, and systems built to hold up when real users show up. Scroll down and click anything. It works.</p>
+<div class="role">Software Engineer — <span id="typed">backend &amp; AI products</span><span class="caret" aria-hidden="true"></span></div>
+<p class="lede">I don't just write code, I ship it. <strong>Ten products of mine are live right now</strong> — a chat AI people talk to in Hindi, and small tools that fix real problems. Each one is simple to understand and ready to try. Scroll down and click anything. It works.</p>
 <div class="cta">
 <a class="btn btn-main" href="#work">See the work ↓</a>
 <a class="btn btn-ghost" href="assets/Nikhil-Jha-Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
 <a class="btn btn-ghost" href="https://www.linkedin.com/in/nikhil-jha-868379219" target="_blank" rel="noopener">LinkedIn</a>
 </div>
 <div class="stats">
-<div class="stat"><b>6<i>+</i></b><span>live products shipped</span></div>
-<div class="stat"><b>10K<i>+</i></b><span>users served in production</span></div>
-<div class="stat"><b>500K<i>+</i></b><span>requests handled</span></div>
-<div class="stat"><b>30<i>%</i></b><span>latency cut on a live system</span></div>
+<div class="stat"><b><span class="count" data-to="10">10</span><i>+</i></b><span>live products shipped</span></div>
+<div class="stat"><b><span class="count" data-to="10">10</span>K<i>+</i></b><span>users served in production</span></div>
+<div class="stat"><b><span class="count" data-to="500">500</span>K<i>+</i></b><span>requests handled</span></div>
+<div class="stat"><b><span class="count" data-to="30">30</span><i>%</i></b><span>latency cut on a live system</span></div>
 </div>
 </div>
 <div class="portrait" id="portrait">
@@ -161,6 +197,11 @@ footer{border-top:1px solid var(--line);padding:30px 0 42px}
 </div>
 </div>
 
+<div class="marquee" aria-hidden="true"><div class="marquee-track">
+<span>Zindagi AI</span><i>◆</i><span>NexusGraph</span><i>◆</i><span>GuardrailForge</span><i>◆</i><span>RAGLens</span><i>◆</i><span>MCP Contract Lab</span><i>◆</i><span>MetaScrub</span><i>◆</i><span>AgentTrace Lab</span><i>◆</i><span>KVForge</span><i>◆</i><span>RouteForge</span><i>◆</i><span>CacheHit Lab</span><i>◆</i>
+<span>Zindagi AI</span><i>◆</i><span>NexusGraph</span><i>◆</i><span>GuardrailForge</span><i>◆</i><span>RAGLens</span><i>◆</i><span>MCP Contract Lab</span><i>◆</i><span>MetaScrub</span><i>◆</i><span>AgentTrace Lab</span><i>◆</i><span>KVForge</span><i>◆</i><span>RouteForge</span><i>◆</i><span>CacheHit Lab</span><i>◆</i>
+</div></div>
+
 <section id="work">
 <div class="sec-head reveal"><span class="sec-num">01</span><h2>Work you can<br>click right now</h2></div>
 <p class="sec-sub reveal">No screenshots of things that don't exist. Every card below opens a real, running product. Try them the way a stranger would — that's how I test them too.</p>
@@ -169,7 +210,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 42px}
 <article class="card feature reveal">
 <div class="top"><span class="no">/ 01 — flagship</span><span class="live">LIVE</span></div>
 <h3>Zindagi AI</h3>
-<p>My own chat AI, built for how India actually talks. Ask it in Hindi, Hinglish or Punjabi — it answers in your language, gives today's gold rate and weather, and makes PDF, Excel and Word files you can download. Every user gets their own account and private chat history. I train and improve it every single day.</p>
+<p>My own chat AI, built for how people actually talk. Ask it in Hindi, Hinglish or Punjabi — it answers in your language, gives today's gold rate and weather, and makes PDF, Excel and Word files you can download. Every user gets their own account and private chat history. I train and improve it every single day.</p>
 <div class="tags"><span>Python</span><span>FastAPI</span><span>Google login</span><span>Live data</span><span>File generation</span></div>
 <a class="go" href="https://zindagi-ai.vercel.app/" target="_blank" rel="noopener">Open Zindagi AI →</a>
 </article>
@@ -177,7 +218,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 42px}
 <article class="card reveal">
 <div class="top"><span class="no">/ 02</span><span class="live">LIVE</span></div>
 <h3>NexusGraph Studio</h3>
-<p>Drop in documents and it builds a knowledge graph you can actually explore — entities, links and answers with citations back to the source. Built so an answer never floats free of its evidence.</p>
+<p>Give it your documents. It connects the people, places and ideas inside them, then answers your questions and shows exactly which line the answer came from.</p>
 <div class="tags"><span>Graph RAG</span><span>Knowledge graphs</span><span>LangGraph</span></div>
 <a class="go" href="https://nexusgraph-ai.vercel.app/" target="_blank" rel="noopener">Open NexusGraph →</a>
 </article>
@@ -185,7 +226,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 42px}
 <article class="card reveal">
 <div class="top"><span class="no">/ 03</span><span class="live">LIVE</span></div>
 <h3>GuardrailForge</h3>
-<p>A safety layer for AI apps. It checks what goes into a model and what comes out, and blocks the answers that should never reach a user — before they do.</p>
+<p>Checks AI answers before users see them. If an answer is unsafe, wrong or private data is leaking, it stops it. Try a bad prompt and watch it get blocked.</p>
 <div class="tags"><span>AI safety</span><span>Policy checks</span><span>FastAPI</span></div>
 <a class="go" href="https://guardrailforge.vercel.app" target="_blank" rel="noopener">Open GuardrailForge →</a>
 </article>
@@ -193,7 +234,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 42px}
 <article class="card reveal">
 <div class="top"><span class="no">/ 04</span><span class="live">LIVE</span></div>
 <h3>RAGLens</h3>
-<p>When a retrieval system gives a wrong answer, RAGLens shows you exactly where it went wrong — which chunk, which score, which step. Debugging RAG stops being guesswork.</p>
+<p>Your AI gave a wrong answer? RAGLens shows why — which document piece it picked, how it scored, and where it went wrong. No more guessing.</p>
 <div class="tags"><span>RAG evals</span><span>Retrieval</span><span>Observability</span></div>
 <a class="go" href="https://raglens-lab-nine.vercel.app" target="_blank" rel="noopener">Open RAGLens →</a>
 </article>
@@ -201,7 +242,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 42px}
 <article class="card reveal">
 <div class="top"><span class="no">/ 05</span><span class="live">LIVE</span></div>
 <h3>MCP Contract Lab</h3>
-<p>A lab for testing MCP tools before they break in production. It checks tool contracts, catches schema drift, and tells you plainly what will fail and why.</p>
+<p>Test your MCP tools here before real users break them. It checks the tool shape and tells you in plain words what will fail, and why.</p>
 <div class="tags"><span>MCP</span><span>Tool testing</span><span>Contracts</span></div>
 <a class="go" href="https://mcp-contract-lab.vercel.app" target="_blank" rel="noopener">Open MCP Contract Lab →</a>
 </article>
@@ -209,9 +250,41 @@ footer{border-top:1px solid var(--line);padding:30px 0 42px}
 <article class="card reveal">
 <div class="top"><span class="no">/ 06</span><span class="live">LIVE</span></div>
 <h3>MetaScrub</h3>
-<p>Photos and documents quietly carry your location, device and name inside them. MetaScrub finds that hidden data, scores the risk, and strips what you choose — entirely in your browser, nothing uploaded.</p>
+<p>Your photo secretly carries your location and phone name inside it. MetaScrub finds that hidden data and removes it. Everything happens in your browser — nothing is uploaded.</p>
 <div class="tags"><span>Privacy</span><span>EXIF / PDF</span><span>In-browser</span></div>
 <a class="go" href="https://metascrub-alpha.vercel.app" target="_blank" rel="noopener">Open MetaScrub →</a>
+</article>
+
+<article class="card reveal">
+<div class="top"><span class="no">/ 07</span><span class="live">LIVE</span></div>
+<h3>AgentTrace Lab</h3>
+<p>Paste your AI agent run here. It shows where the agent got stuck, how much it cost, which step was slow — and how to fix each problem.</p>
+<div class="tags"><span>Agent evals</span><span>LangGraph</span><span>Observability</span></div>
+<a class="go" href="https://agenttrace-lab.vercel.app" target="_blank" rel="noopener">Open AgentTrace Lab →</a>
+</article>
+
+<article class="card reveal">
+<div class="top"><span class="no">/ 08</span><span class="live">LIVE</span></div>
+<h3>KVForge</h3>
+<p>Pick a model and a GPU. KVForge tells you if it fits, how much memory it eats, and what a million tokens will cost — before you rent the machine.</p>
+<div class="tags"><span>GPU memory</span><span>Cost planning</span><span>FastAPI</span></div>
+<a class="go" href="https://kvforge.vercel.app" target="_blank" rel="noopener">Open KVForge →</a>
+</article>
+
+<article class="card reveal">
+<div class="top"><span class="no">/ 09</span><span class="live">LIVE</span></div>
+<h3>RouteForge</h3>
+<p>Not every question needs your priciest model. RouteForge compares five ways to route traffic and shows the bill, the quality and the speed side by side.</p>
+<div class="tags"><span>Model routing</span><span>Cost vs quality</span><span>Simulation</span></div>
+<a class="go" href="https://routeforge-rust.vercel.app" target="_blank" rel="noopener">Open RouteForge →</a>
+</article>
+
+<article class="card reveal">
+<div class="top"><span class="no">/ 10</span><span class="live">LIVE</span></div>
+<h3>CacheHit Lab</h3>
+<p>A cache can save real money — or quietly serve wrong answers. Move one slider and see the savings, the hit rate and the risk before you ship it.</p>
+<div class="tags"><span>Semantic cache</span><span>Risk check</span><span>Simulation</span></div>
+<a class="go" href="https://cachehit-lab.vercel.app" target="_blank" rel="noopener">Open CacheHit Lab →</a>
 </article>
 
 </div>
@@ -221,7 +294,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 42px}
 <div class="sec-head reveal"><span class="sec-num">02</span><h2>How I work</h2></div>
 <div class="about">
 <div class="reveal">
-<p>I'm a software engineer from Delhi. My home ground is the part of the product nobody sees — <strong>APIs, data pipelines, and the AI layer</strong> — the part that decides whether everything else stands or falls.</p>
+<p>I'm a software engineer. My home ground is the part of the product nobody sees — <strong>APIs, data pipelines, and the AI layer</strong> — the part that decides whether everything else stands or falls.</p>
 <p>At work I build backend and data systems used by thousands of people. On my own time I build products end to end: idea, code, deploy, then I sit and use them like a stranger until they stop breaking. <strong>Half-done is not a state I ship.</strong></p>
 <p>If your team needs someone who can own a feature from a blank page to a live URL — and keep it fast, safe and honest after launch — that's the job I already do every day.</p>
 </div>
@@ -238,8 +311,8 @@ footer{border-top:1px solid var(--line);padding:30px 0 42px}
 <p class="sec-sub reveal">Short version. The long version is on GitHub, commit by commit.</p>
 <div class="timeline">
 <div class="tl reveal"><time>2025 — NOW</time><h3>Software Engineer</h3><p>Building backend, data and AI systems in production — services serving 10K+ users, pipelines moving real data, and GenAI features where a wrong answer actually costs something.</p></div>
-<div class="tl reveal"><time>2025</time><h3>Contract engineer, remote</h3><p>Worked with a US-based team across time zones. Learned the habit that still runs my work: ship small, verify live, never trust "it worked on my machine."</p></div>
-<div class="tl reveal"><time>EVERY DAY</time><h3>Builder, after hours</h3><p>Zindagi AI, NexusGraph, GuardrailForge, RAGLens, MCP Contract Lab, MetaScrub — designed, built and deployed by me, improved in public, one hard problem at a time.</p></div>
+<div class="tl reveal"><time>2025</time><h3>Contract engineer</h3><p>Worked with a US-based team across time zones. Learned the habit that still runs my work: ship small, verify live, never trust "it worked on my machine."</p></div>
+<div class="tl reveal"><time>EVERY DAY</time><h3>Builder, after hours</h3><p>Zindagi AI, NexusGraph, GuardrailForge, RAGLens, MCP Contract Lab, MetaScrub, AgentTrace Lab, KVForge, RouteForge, CacheHit Lab — designed, built and deployed by me, improved in public, one hard problem at a time.</p></div>
 <div class="tl reveal"><time>CERTIFIED</time><h3>SnowPro Core</h3><p>Snowflake's core certification — data warehousing, pipelines and the SQL that has to be right the first time.</p></div>
 </div>
 </section>
@@ -247,7 +320,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 42px}
 <section class="contact" id="contact">
 <div class="kicker reveal" style="justify-content:center">Next step</div>
 <h2 class="reveal">Let's build<br>something real.</h2>
-<p class="reveal">Remote roles and serious contract work — backend, AI products, data systems. I reply fast, and I bring live links, not promises.</p>
+<p class="reveal">Backend, AI products, data systems — that is my work. I reply fast, and I bring live links, not promises.</p>
 <div class="cta reveal" style="justify-content:center">
 <a class="btn btn-main" href="https://www.linkedin.com/in/nikhil-jha-868379219" target="_blank" rel="noopener">Message me on LinkedIn</a>
 <a class="btn btn-ghost" href="https://github.com/niikhiljha" target="_blank" rel="noopener">GitHub — niikhiljha</a>
@@ -257,7 +330,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 42px}
 
 </div></main>
 <footer><div class="wrap foot">
-<span>© 2026 Nikhil Kumar Jha · Delhi, India</span>
+<span>© 2026 Nikhil Kumar Jha</span>
 <span><a href="https://github.com/niikhiljha" target="_blank" rel="noopener">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/nikhil-jha-868379219" target="_blank" rel="noopener">LinkedIn</a> &nbsp;·&nbsp; <a href="#top">Back to top ↑</a></span>
 </div></footer>
 
@@ -316,6 +389,36 @@ document.querySelectorAll('.card').forEach(function(c){tilt(c,7);});
 var io=new IntersectionObserver(function(es){es.forEach(function(e){
 if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
 document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+
+// Spotlight extras: progress bar, cursor glow, typing role, animated counters.
+(function(){
+var bar=document.getElementById('progress'),glow=document.getElementById('cursor-glow');
+addEventListener('scroll',function(){
+var h=document.documentElement,max=h.scrollHeight-innerHeight;
+bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';},{passive:true});
+addEventListener('pointermove',function(e){
+glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px';},{passive:true});
+var words=['backend & AI products','products people actually use','APIs that stay fast','tools you can click right now'];
+var el=document.getElementById('typed');
+if(el&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+var wi=0,ci=words[0].length,del=false;
+(function tick(){
+var w=words[wi];
+el.textContent=w.slice(0,ci);
+if(!del){if(ci<w.length){ci++;setTimeout(tick,46);}
+else{del=true;setTimeout(tick,1900);}}
+else{if(ci>0){ci--;setTimeout(tick,22);}
+else{del=false;wi=(wi+1)%words.length;setTimeout(tick,260);}}
+})();}
+var cio=new IntersectionObserver(function(es){es.forEach(function(e){
+if(!e.isIntersecting)return;cio.unobserve(e.target);
+var to=+e.target.dataset.to,t0=performance.now();
+(function step(now){var k=Math.min(1,(now-t0)/1300);
+e.target.textContent=Math.round(to*(1-Math.pow(1-k,3)));
+if(k<1)requestAnimationFrame(step);})(t0);
+});},{threshold:.5});
+document.querySelectorAll('.count').forEach(function(c){cio.observe(c);});
+})();
 </script>
 </body>
 </html>
