@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nikhil Kumar Jha — Software Engineer</title>
-<meta name="description" content="Nikhil Kumar Jha, software engineer. I build backend systems and AI products people actually use. Creator of Zindagi AI and NexusGraph Studio.">
-<meta property="og:title" content="Nikhil Kumar Jha — Software Engineer">
-<meta property="og:description" content="I build things, ship them, and keep them running. Ten live products below — click any of them.">
+<title>Nikhil Kumar Jha: Software Engineer</title>
+<meta name="description" content="Nikhil Kumar Jha, software engineer. Twelve live products you can click and try, from a chat app that speaks your language to tools that fix real problems.">
+<meta property="og:title" content="Nikhil Kumar Jha: Software Engineer">
+<meta property="og:description" content="I build things, ship them and keep them running. Twelve live products below. Click any of them.">
 <meta property="og:image" content="assets/profile.jpg">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='42' fill='%23ff4d2e'/><text x='50' y='66' font-size='52' font-family='Arial' font-weight='bold' text-anchor='middle' fill='white'>N</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -149,6 +149,43 @@ h1 .thin{background:linear-gradient(90deg,transparent,var(--ink),transparent);ba
 .contact h2{text-shadow:0 0 60px rgba(255,77,46,.35)}
 @media(max-width:680px){.marquee-track{font-size:.95rem}.card{padding:26px}.card p{min-height:0}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* --- plain cards + phone friendly + real 3D --- */
+html,body{overflow-x:clip}
+#scene{opacity:0;transition:opacity 1.2s ease}
+#scene.on{opacity:1}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(720px 520px at 74% 38%,rgba(255,77,46,.16),transparent 62%),radial-gradient(560px 420px at 12% 78%,rgba(255,176,46,.08),transparent 60%)}
+.card p{min-height:0;margin-bottom:14px}
+.card .ex{border-left:3px solid var(--gold);background:rgba(255,176,46,.06);border-radius:0 12px 12px 0;padding:10px 14px;color:#e8dfc9;font-size:.95rem;margin-bottom:20px;transform:translateZ(28px)}
+.card .go{min-height:44px;align-items:center;padding:10px 2px}
+.btn{min-height:50px}
+.hire{min-height:44px;display:inline-flex;align-items:center}
+.links a{padding:10px 2px}
+.links a.hire{padding:10px 18px}
+.stat b span{font-size:inherit;color:inherit}
+.foot a{display:inline-block;padding:12px 2px}
+.logo{display:inline-flex;align-items:center;min-height:44px}
+img{max-width:100%}
+@media(max-width:680px){
+  .wrap{padding:0 18px}
+  nav{padding:12px 18px}
+  .hero{padding:112px 0 56px;gap:34px;min-height:0}
+  h1{font-size:clamp(2.7rem,14.5vw,4rem)}
+  .role{font-size:1.18rem}
+  .lede{font-size:1rem}
+  .cta{gap:10px}.btn{padding:13px 20px;flex:1 1 auto;justify-content:center}
+  .stats{margin-top:38px}
+  .stat b{font-size:1.65rem}
+  .portrait .frame{width:min(340px,86vw)}
+  .chip{font-size:.74rem;padding:8px 12px}
+  .chip.c1{left:0}.chip.c2{right:0}
+  section{padding:72px 0 16px}
+  .sec-sub{margin-bottom:32px}
+  .card{padding:24px 20px;border-radius:18px}
+  .card h3{font-size:1.45rem}
+  .contact{padding:84px 0 64px}
+  .contact .btn{flex:1 1 100%}
+}
 </style>
 </head>
 <body>
@@ -171,15 +208,15 @@ h1 .thin{background:linear-gradient(90deg,transparent,var(--ink),transparent);ba
 <div>
 <div class="kicker">Software Engineer</div>
 <h1>NIKHIL<span class="thin">KUMAR</span>JHA<span class="hot">.</span></h1>
-<div class="role">Software Engineer — <span id="typed">backend &amp; AI products</span><span class="caret" aria-hidden="true"></span></div>
-<p class="lede">I don't just write code, I ship it. <strong>Ten products of mine are live right now</strong> — a chat AI people talk to in Hindi, and small tools that fix real problems. Each one is simple to understand and ready to try. Scroll down and click anything. It works.</p>
+<div class="role">Software Engineer: <span id="typed">backend &amp; AI products</span><span class="caret" aria-hidden="true"></span></div>
+<p class="lede">I build things and put them live. <strong>Twelve of my products are running right now.</strong> A chat app people talk to in their own language and small tools that fix real problems. Every one is easy to understand and ready to try. Scroll down and tap anything. It works.</p>
 <div class="cta">
 <a class="btn btn-main" href="#work">See the work ↓</a>
 <a class="btn btn-ghost" href="assets/Nikhil-Jha-Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
 <a class="btn btn-ghost" href="https://www.linkedin.com/in/nikhil-jha-868379219" target="_blank" rel="noopener">LinkedIn</a>
 </div>
 <div class="stats">
-<div class="stat"><b><span class="count" data-to="10">10</span><i>+</i></b><span>live products shipped</span></div>
+<div class="stat"><b><span class="count" data-to="12">12</span><i>+</i></b><span>live products shipped</span></div>
 <div class="stat"><b><span class="count" data-to="10">10</span>K<i>+</i></b><span>users served in production</span></div>
 <div class="stat"><b><span class="count" data-to="500">500</span>K<i>+</i></b><span>requests handled</span></div>
 <div class="stat"><b><span class="count" data-to="30">30</span><i>%</i></b><span>latency cut on a live system</span></div>
@@ -192,99 +229,127 @@ h1 .thin{background:linear-gradient(90deg,transparent,var(--ink),transparent);ba
 <div class="shade"></div>
 <div class="tag"><b>Nikhil Kumar Jha</b><span>builds · ships · owns it</span></div>
 </div>
-<div class="chip c1"><b>●</b> Zindagi AI — live</div>
+<div class="chip c1"><b>●</b> Zindagi AI · live</div>
 <div class="chip c2">Python · FastAPI · AWS</div>
 </div>
 </div>
 
 <div class="marquee" aria-hidden="true"><div class="marquee-track">
-<span>Zindagi AI</span><i>◆</i><span>NexusGraph</span><i>◆</i><span>GuardrailForge</span><i>◆</i><span>RAGLens</span><i>◆</i><span>MCP Contract Lab</span><i>◆</i><span>MetaScrub</span><i>◆</i><span>AgentTrace Lab</span><i>◆</i><span>KVForge</span><i>◆</i><span>RouteForge</span><i>◆</i><span>CacheHit Lab</span><i>◆</i>
-<span>Zindagi AI</span><i>◆</i><span>NexusGraph</span><i>◆</i><span>GuardrailForge</span><i>◆</i><span>RAGLens</span><i>◆</i><span>MCP Contract Lab</span><i>◆</i><span>MetaScrub</span><i>◆</i><span>AgentTrace Lab</span><i>◆</i><span>KVForge</span><i>◆</i><span>RouteForge</span><i>◆</i><span>CacheHit Lab</span><i>◆</i>
+<span>Zindagi AI</span><i>◆</i><span>NexusGraph</span><i>◆</i><span>GuardrailForge</span><i>◆</i><span>RAGLens</span><i>◆</i><span>MCP Contract Lab</span><i>◆</i><span>MetaScrub</span><i>◆</i><span>AgentTrace Lab</span><i>◆</i><span>KVForge</span><i>◆</i><span>RouteForge</span><i>◆</i><span>CacheHit Lab</span><i>◆</i><span>ContextPack Lab</span><i>◆</i><span>SpecForge</span><i>◆</i>
+<span>Zindagi AI</span><i>◆</i><span>NexusGraph</span><i>◆</i><span>GuardrailForge</span><i>◆</i><span>RAGLens</span><i>◆</i><span>MCP Contract Lab</span><i>◆</i><span>MetaScrub</span><i>◆</i><span>AgentTrace Lab</span><i>◆</i><span>KVForge</span><i>◆</i><span>RouteForge</span><i>◆</i><span>CacheHit Lab</span><i>◆</i><span>ContextPack Lab</span><i>◆</i><span>SpecForge</span><i>◆</i>
 </div></div>
 
 <section id="work">
 <div class="sec-head reveal"><span class="sec-num">01</span><h2>Work you can<br>click right now</h2></div>
-<p class="sec-sub reveal">No screenshots of things that don't exist. Every card below opens a real, running product. Try them the way a stranger would — that's how I test them too.</p>
+<p class="sec-sub reveal">No screenshots of things that don't exist. Every card below opens a real product that is running right now. Read one line, tap “Try it live” and judge it yourself. That is how I test them too.</p>
 <div class="grid">
 
 <article class="card feature reveal">
-<div class="top"><span class="no">/ 01 — flagship</span><span class="live">LIVE</span></div>
+<div class="top"><span class="no">/ 01 · flagship</span><span class="live">LIVE</span></div>
 <h3>Zindagi AI</h3>
-<p>My own chat AI, built for how people actually talk. Ask it in Hindi, Hinglish or Punjabi — it answers in your language, gives today's gold rate and weather, and makes PDF, Excel and Word files you can download. Every user gets their own account and private chat history. I train and improve it every single day.</p>
-<div class="tags"><span>Python</span><span>FastAPI</span><span>Google login</span><span>Live data</span><span>File generation</span></div>
-<a class="go" href="https://zindagi-ai.vercel.app/" target="_blank" rel="noopener">Open Zindagi AI →</a>
+<p>Talk to it like a person. Ask in Hindi, Hinglish, Punjabi or English. It answers in your language, tells you today's gold rate and weather and makes PDF, Excel and Word files you can download. Your chats stay private in your own account.</p>
+<div class="ex">Try asking: “What is the gold rate today?”</div>
+<div class="tags"><span>Chat in your language</span><span>Today's live rates</span><span>Makes files for you</span></div>
+<a class="go" href="https://zindagi-ai.vercel.app/" target="_blank" rel="noopener">Try it live →</a>
 </article>
 
 <article class="card reveal">
 <div class="top"><span class="no">/ 02</span><span class="live">LIVE</span></div>
 <h3>NexusGraph Studio</h3>
-<p>Give it your documents. It connects the people, places and ideas inside them, then answers your questions and shows exactly which line the answer came from.</p>
-<div class="tags"><span>Graph RAG</span><span>Knowledge graphs</span><span>LangGraph</span></div>
-<a class="go" href="https://nexusgraph-ai.vercel.app/" target="_blank" rel="noopener">Open NexusGraph →</a>
+<p>Put in your files and ask questions. It joins the dots between the people and topics inside them, then shows the exact line each answer came from, so you can check it yourself.</p>
+<div class="ex">50 PDFs in, one question out: “who approved this and where is it written?”</div>
+<div class="tags"><span>Ask your files</span><span>Shows the source line</span><span>Connects the dots</span></div>
+<a class="go" href="https://nexusgraph-ai.vercel.app/" target="_blank" rel="noopener">Try it live →</a>
 </article>
 
 <article class="card reveal">
 <div class="top"><span class="no">/ 03</span><span class="live">LIVE</span></div>
 <h3>GuardrailForge</h3>
-<p>Checks AI answers before users see them. If an answer is unsafe, wrong or private data is leaking, it stops it. Try a bad prompt and watch it get blocked.</p>
-<div class="tags"><span>AI safety</span><span>Policy checks</span><span>FastAPI</span></div>
-<a class="go" href="https://guardrailforge.vercel.app" target="_blank" rel="noopener">Open GuardrailForge →</a>
+<p>Stops an AI from saying the wrong thing. Before an answer reaches a user, it checks for unsafe words, private data and made-up facts and blocks them.</p>
+<div class="ex">Paste a message with a phone number in it and watch it get caught.</div>
+<div class="tags"><span>Blocks bad answers</span><span>Catches private data</span><span>One-click check</span></div>
+<a class="go" href="https://guardrailforge.vercel.app" target="_blank" rel="noopener">Try it live →</a>
 </article>
 
 <article class="card reveal">
 <div class="top"><span class="no">/ 04</span><span class="live">LIVE</span></div>
 <h3>RAGLens</h3>
-<p>Your AI gave a wrong answer? RAGLens shows why — which document piece it picked, how it scored, and where it went wrong. No more guessing.</p>
-<div class="tags"><span>RAG evals</span><span>Retrieval</span><span>Observability</span></div>
-<a class="go" href="https://raglens-lab-nine.vercel.app" target="_blank" rel="noopener">Open RAGLens →</a>
+<p>When a chatbot answers from your documents and gets it wrong, this shows why, which page it picked and where the right page actually ranked. No more guessing.</p>
+<div class="ex">Wrong answer in, clear reason out: “it picked page 4, the answer was on page 9.”</div>
+<div class="tags"><span>Finds why it failed</span><span>Page-by-page view</span><span>Fix with proof</span></div>
+<a class="go" href="https://raglens-lab-nine.vercel.app" target="_blank" rel="noopener">Try it live →</a>
 </article>
 
 <article class="card reveal">
 <div class="top"><span class="no">/ 05</span><span class="live">LIVE</span></div>
 <h3>MCP Contract Lab</h3>
-<p>Test your MCP tools here before real users break them. It checks the tool shape and tells you in plain words what will fail, and why.</p>
-<div class="tags"><span>MCP</span><span>Tool testing</span><span>Contracts</span></div>
-<a class="go" href="https://mcp-contract-lab.vercel.app" target="_blank" rel="noopener">Open MCP Contract Lab →</a>
+<p>Test the tools an AI assistant can use, before real users break them. It finds broken or unsafe tools and explains the problem in plain words.</p>
+<div class="ex">Like a safety check for every button the AI is allowed to press.</div>
+<div class="tags"><span>Tests AI tools</span><span>Catches unsafe ones</span><span>Plain-word reports</span></div>
+<a class="go" href="https://mcp-contract-lab.vercel.app" target="_blank" rel="noopener">Try it live →</a>
 </article>
 
 <article class="card reveal">
 <div class="top"><span class="no">/ 06</span><span class="live">LIVE</span></div>
-<h3>MetaScrub</h3>
-<p>Your photo secretly carries your location and phone name inside it. MetaScrub finds that hidden data and removes it. Everything happens in your browser — nothing is uploaded.</p>
-<div class="tags"><span>Privacy</span><span>EXIF / PDF</span><span>In-browser</span></div>
-<a class="go" href="https://metascrub-alpha.vercel.app" target="_blank" rel="noopener">Open MetaScrub →</a>
+<h3>AgentTrace Lab</h3>
+<p>An AI agent did something strange? Paste its run here and see, step by step, where it got stuck, which step was slow and what the whole thing cost.</p>
+<div class="ex">A flight recorder for AI agents. Every step, timed and priced.</div>
+<div class="tags"><span>Step-by-step replay</span><span>Slow-step finder</span><span>Cost per run</span></div>
+<a class="go" href="https://agenttrace-lab.vercel.app" target="_blank" rel="noopener">Try it live →</a>
 </article>
 
 <article class="card reveal">
 <div class="top"><span class="no">/ 07</span><span class="live">LIVE</span></div>
-<h3>AgentTrace Lab</h3>
-<p>Paste your AI agent run here. It shows where the agent got stuck, how much it cost, which step was slow — and how to fix each problem.</p>
-<div class="tags"><span>Agent evals</span><span>LangGraph</span><span>Observability</span></div>
-<a class="go" href="https://agenttrace-lab.vercel.app" target="_blank" rel="noopener">Open AgentTrace Lab →</a>
+<h3>KVForge</h3>
+<p>Before you rent an expensive GPU server, check if your model will even fit on it and what it will cost to run. Pick a model, pick a machine, get a straight answer.</p>
+<div class="ex">Saves you from renting a big machine for a job a small one could do.</div>
+<div class="tags"><span>Will it fit?</span><span>Running cost</span><span>Before you rent</span></div>
+<a class="go" href="https://kvforge.vercel.app" target="_blank" rel="noopener">Try it live →</a>
 </article>
 
 <article class="card reveal">
 <div class="top"><span class="no">/ 08</span><span class="live">LIVE</span></div>
-<h3>KVForge</h3>
-<p>Pick a model and a GPU. KVForge tells you if it fits, how much memory it eats, and what a million tokens will cost — before you rent the machine.</p>
-<div class="tags"><span>GPU memory</span><span>Cost planning</span><span>FastAPI</span></div>
-<a class="go" href="https://kvforge.vercel.app" target="_blank" rel="noopener">Open KVForge →</a>
+<h3>RouteForge</h3>
+<p>Easy questions don't need your priciest model. Compare five ways of splitting work between cheap and strong models and see the bill, the quality and the speed side by side.</p>
+<div class="ex">Like sending small parcels by bike and big ones by truck.</div>
+<div class="tags"><span>Lower bill</span><span>Quality kept</span><span>Five ways compared</span></div>
+<a class="go" href="https://routeforge-rust.vercel.app" target="_blank" rel="noopener">Try it live →</a>
 </article>
 
 <article class="card reveal">
 <div class="top"><span class="no">/ 09</span><span class="live">LIVE</span></div>
-<h3>RouteForge</h3>
-<p>Not every question needs your priciest model. RouteForge compares five ways to route traffic and shows the bill, the quality and the speed side by side.</p>
-<div class="tags"><span>Model routing</span><span>Cost vs quality</span><span>Simulation</span></div>
-<a class="go" href="https://routeforge-rust.vercel.app" target="_blank" rel="noopener">Open RouteForge →</a>
+<h3>CacheHit Lab</h3>
+<p>People ask the same thing in different words. Reusing past answers saves real money. Move one slider to see the saving and the risk of reusing a wrong answer.</p>
+<div class="ex">“Delivery time?” and “How many days will it take?” One answer, used twice.</div>
+<div class="tags"><span>Reuse old answers</span><span>See the saving</span><span>See the risk</span></div>
+<a class="go" href="https://cachehit-lab.vercel.app" target="_blank" rel="noopener">Try it live →</a>
 </article>
 
 <article class="card reveal">
 <div class="top"><span class="no">/ 10</span><span class="live">LIVE</span></div>
-<h3>CacheHit Lab</h3>
-<p>A cache can save real money — or quietly serve wrong answers. Move one slider and see the savings, the hit rate and the risk before you ship it.</p>
-<div class="tags"><span>Semantic cache</span><span>Risk check</span><span>Simulation</span></div>
-<a class="go" href="https://cachehit-lab.vercel.app" target="_blank" rel="noopener">Open CacheHit Lab →</a>
+<h3>ContextPack Lab</h3>
+<p>An AI can only read a limited amount at once. This picks the most useful pieces to fit that space, skips the repeats and shows exactly what got left out.</p>
+<div class="ex">Like packing a small bag: only what matters, nothing wasted.</div>
+<div class="tags"><span>Best pieces first</span><span>No wasted space</span><span>Shows what's left out</span></div>
+<a class="go" href="https://contextpack-lab.vercel.app" target="_blank" rel="noopener">Try it live →</a>
+</article>
+
+<article class="card reveal">
+<div class="top"><span class="no">/ 11</span><span class="live">LIVE</span></div>
+<h3>SpecForge</h3>
+<p>A small, fast model guesses what the big model will say next, so answers can come quicker. This shows when that trick helps, when it slows you down and the best setting for your numbers.</p>
+<div class="ex">Guessing the next word right is free speed. Guessing wrong costs time.</div>
+<div class="tags"><span>Faster answers</span><span>When it hurts</span><span>Best setting</span></div>
+<a class="go" href="https://specforge-rho.vercel.app" target="_blank" rel="noopener">Try it live →</a>
+</article>
+
+<article class="card reveal">
+<div class="top"><span class="no">/ 12</span><span class="live">LIVE</span></div>
+<h3>MetaScrub</h3>
+<p>Your photos and PDFs secretly carry hidden details: where you were, which phone you used and your name. This finds them and removes them, right in your browser. Nothing is uploaded anywhere.</p>
+<div class="ex">Send a photo without sending your location with it.</div>
+<div class="tags"><span>Finds hidden details</span><span>Removes them</span><span>Nothing uploaded</span></div>
+<a class="go" href="https://metascrub-alpha.vercel.app" target="_blank" rel="noopener">Try it live →</a>
 </article>
 
 </div>
@@ -294,9 +359,9 @@ h1 .thin{background:linear-gradient(90deg,transparent,var(--ink),transparent);ba
 <div class="sec-head reveal"><span class="sec-num">02</span><h2>How I work</h2></div>
 <div class="about">
 <div class="reveal">
-<p>I'm a software engineer. My home ground is the part of the product nobody sees — <strong>APIs, data pipelines, and the AI layer</strong> — the part that decides whether everything else stands or falls.</p>
+<p>I'm a software engineer. My home ground is the part of the product nobody sees: <strong>APIs, data pipelines and the AI layer</strong>. That part decides whether everything else stands or falls.</p>
 <p>At work I build backend and data systems used by thousands of people. On my own time I build products end to end: idea, code, deploy, then I sit and use them like a stranger until they stop breaking. <strong>Half-done is not a state I ship.</strong></p>
-<p>If your team needs someone who can own a feature from a blank page to a live URL — and keep it fast, safe and honest after launch — that's the job I already do every day.</p>
+<p>If your team needs someone who can own a feature from a blank page to a live URL, that is the job I already do every day. I keep it fast, safe and honest after launch.</p>
 </div>
 <div class="skills reveal">
 <div class="row"><h3>Backend</h3><div class="pills"><span>Python</span><span>FastAPI</span><span>Java</span><span>Spring Boot</span><span>PostgreSQL</span><span>Redis</span><span>REST APIs</span></div></div>
@@ -310,20 +375,20 @@ h1 .thin{background:linear-gradient(90deg,transparent,var(--ink),transparent);ba
 <div class="sec-head reveal"><span class="sec-num">03</span><h2>The path so far</h2></div>
 <p class="sec-sub reveal">Short version. The long version is on GitHub, commit by commit.</p>
 <div class="timeline">
-<div class="tl reveal"><time>2025 — NOW</time><h3>Software Engineer</h3><p>Building backend, data and AI systems in production — services serving 10K+ users, pipelines moving real data, and GenAI features where a wrong answer actually costs something.</p></div>
+<div class="tl reveal"><time>2025 - NOW</time><h3>Software Engineer</h3><p>Building backend, data and AI systems in production: services serving 10K+ users, pipelines moving real data and GenAI features where a wrong answer actually costs something.</p></div>
 <div class="tl reveal"><time>2025</time><h3>Contract engineer</h3><p>Worked with a US-based team across time zones. Learned the habit that still runs my work: ship small, verify live, never trust "it worked on my machine."</p></div>
-<div class="tl reveal"><time>EVERY DAY</time><h3>Builder, after hours</h3><p>Zindagi AI, NexusGraph, GuardrailForge, RAGLens, MCP Contract Lab, MetaScrub, AgentTrace Lab, KVForge, RouteForge, CacheHit Lab — designed, built and deployed by me, improved in public, one hard problem at a time.</p></div>
-<div class="tl reveal"><time>CERTIFIED</time><h3>SnowPro Core</h3><p>Snowflake's core certification — data warehousing, pipelines and the SQL that has to be right the first time.</p></div>
+<div class="tl reveal"><time>EVERY DAY</time><h3>Builder, after hours</h3><p>Zindagi AI, NexusGraph Studio, GuardrailForge, RAGLens, MCP Contract Lab, AgentTrace Lab, KVForge, RouteForge, CacheHit Lab, ContextPack Lab, SpecForge and MetaScrub. All designed, built and deployed by me and improved in public, one hard problem at a time.</p></div>
+<div class="tl reveal"><time>CERTIFIED</time><h3>SnowPro Core</h3><p>Snowflake's core certification: data warehousing, pipelines and the SQL that has to be right the first time.</p></div>
 </div>
 </section>
 
 <section class="contact" id="contact">
 <div class="kicker reveal" style="justify-content:center">Next step</div>
 <h2 class="reveal">Let's build<br>something real.</h2>
-<p class="reveal">Backend, AI products, data systems — that is my work. I reply fast, and I bring live links, not promises.</p>
+<p class="reveal">Backend, AI products and data systems are my work. I reply fast and I bring live links, not promises.</p>
 <div class="cta reveal" style="justify-content:center">
 <a class="btn btn-main" href="https://www.linkedin.com/in/nikhil-jha-868379219" target="_blank" rel="noopener">Message me on LinkedIn</a>
-<a class="btn btn-ghost" href="https://github.com/niikhiljha" target="_blank" rel="noopener">GitHub — niikhiljha</a>
+<a class="btn btn-ghost" href="https://github.com/niikhiljha" target="_blank" rel="noopener">GitHub: niikhiljha</a>
 <a class="btn btn-ghost" href="assets/Nikhil-Jha-Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
 </div>
 </section>
@@ -335,45 +400,119 @@ h1 .thin{background:linear-gradient(90deg,transparent,var(--ink),transparent);ba
 </div></footer>
 
 <script>
-// 3D particle sphere + orbiting ring, mouse-reactive. Pure canvas, no libraries.
+// Real 3D hero scene (Three.js), loaded after the text so the page is fast first.
+// Phone gets fewer points and a lower pixel ratio; if WebGL/CDN fails, the CSS glow stays.
 (function(){
-var cv=document.getElementById('scene'),ctx=cv.getContext('2d'),W,H,mx=.5,my=.5,tx=.5,ty=.5,t=0;
-function size(){W=cv.width=innerWidth;H=cv.height=innerHeight}
-size();addEventListener('resize',size);
-addEventListener('pointermove',function(e){tx=e.clientX/innerWidth;ty=e.clientY/innerHeight});
-var pts=[],N=innerWidth<700?340:620,i;
-for(i=0;i<N;i++){var u=Math.random()*2-1,th=Math.random()*Math.PI*2,r=Math.sqrt(1-u*u);
-pts.push({x:r*Math.cos(th),y:u,z:r*Math.sin(th),s:Math.random()});}
+var cv=document.getElementById('scene');
+if(!cv||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+var started=false;
+function start(){if(started)return;started=true;
+var CDNS=['https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js','https://unpkg.com/three@0.160.0/build/three.module.min.js','https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.module.min.js'];
+(function tryImport(i){if(i>=CDNS.length)return;import(CDNS[i]).then(function(THREE){
+var phone=innerWidth<700;
+var renderer;
+try{renderer=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:!phone,powerPreference:'low-power'});}
+catch(e){return;}
+renderer.setPixelRatio(Math.min(devicePixelRatio||1,phone?1.4:1.75));
+renderer.setSize(innerWidth,innerHeight);
+var scene=new THREE.Scene();
+var camera=new THREE.PerspectiveCamera(52,innerWidth/innerHeight,.1,100);
+camera.position.z=8.2;
+var group=new THREE.Group();scene.add(group);
+// point sphere
+var N=phone?650:1700,pos=new Float32Array(N*3),col=new Float32Array(N*3);
+var cHot=new THREE.Color(0xff5c38),cGold=new THREE.Color(0xffb02e),tmp=new THREE.Color();
+for(var i=0;i<N;i++){
+  var u=Math.random()*2-1,th=Math.random()*Math.PI*2,r=Math.sqrt(1-u*u),rad=2.55+(Math.random()-.5)*.22;
+  pos[i*3]=r*Math.cos(th)*rad;pos[i*3+1]=u*rad;pos[i*3+2]=r*Math.sin(th)*rad;
+  tmp.copy(Math.random()>.85?cGold:cHot);col[i*3]=tmp.r;col[i*3+1]=tmp.g;col[i*3+2]=tmp.b;
+}
+var pg=new THREE.BufferGeometry();
+pg.setAttribute('position',new THREE.BufferAttribute(pos,3));
+pg.setAttribute('color',new THREE.BufferAttribute(col,3));
+var spr=document.createElement('canvas');spr.width=spr.height=64;
+var sg=spr.getContext('2d'),grad=sg.createRadialGradient(32,32,0,32,32,32);
+grad.addColorStop(0,'rgba(255,255,255,1)');grad.addColorStop(.55,'rgba(255,255,255,.85)');grad.addColorStop(1,'rgba(255,255,255,0)');
+sg.fillStyle=grad;sg.fillRect(0,0,64,64);
+var points=new THREE.Points(pg,new THREE.PointsMaterial({size:phone?.075:.062,map:new THREE.CanvasTexture(spr),vertexColors:true,transparent:true,opacity:.95,depthWrite:false}));
+group.add(points);
+// wireframe core
+var core=new THREE.Mesh(new THREE.IcosahedronGeometry(1.55,1),
+  new THREE.MeshBasicMaterial({color:0xff7a4d,wireframe:true,transparent:true,opacity:.34}));
+group.add(core);
+var inner=new THREE.Mesh(new THREE.IcosahedronGeometry(.92,0),
+  new THREE.MeshBasicMaterial({color:0xffb02e,wireframe:true,transparent:true,opacity:.5}));
+group.add(inner);
+// orbit rings
+function ring(radius,color,opacity,tilt){
+  var m=new THREE.Mesh(new THREE.TorusGeometry(radius,.012,8,140),
+    new THREE.MeshBasicMaterial({color:color,transparent:true,opacity:opacity}));
+  m.rotation.x=tilt;group.add(m);return m;
+}
+var ring1=ring(3.35,0xffb02e,.42,1.15),ring2=ring(3.7,0xff4d2e,.22,1.45);
+// floating shards
+var shards=[];
+for(var s=0;s<(phone?5:9);s++){
+  var sh=new THREE.Mesh(new THREE.OctahedronGeometry(.09+Math.random()*.1),
+    new THREE.MeshBasicMaterial({color:s%2?0xffb02e:0xff5c38,wireframe:true,transparent:true,opacity:.75}));
+  var a=Math.random()*Math.PI*2;
+  sh.position.set(Math.cos(a)*3.5,(Math.random()-.5)*3.4,Math.sin(a)*1.6);
+  sh.userData={a:a,sp:.25+Math.random()*.4,ph:Math.random()*6.28};
+  group.add(sh);shards.push(sh);
+}
+function place(){
+  var ph=innerWidth<700;
+  group.position.x=ph?0:2.35;
+  group.position.y=ph?1.55:.15;
+  var sc=ph?.78:1;group.scale.set(sc,sc,sc);
+}
+place();
+var mx=0,my=0,tx=0,ty=0;
+addEventListener('pointermove',function(e){
+  tx=(e.clientX/innerWidth-.5)*2;ty=(e.clientY/innerHeight-.5)*2;
+},{passive:true});
+addEventListener('resize',function(){
+  camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();
+  renderer.setSize(innerWidth,innerHeight);place();
+});
+cv.classList.add('on');
+var clock=new THREE.Clock(),running=true;
 function frame(){
-t+=.0032;mx+=(tx-mx)*.045;my+=(ty-my)*.045;
-ctx.clearRect(0,0,W,H);
-var cx=W*(innerWidth<900?.5:.72),cy=H*.46,R=Math.min(W,H)*.34;
-var ay=t+(mx-.5)*1.5,ax=.42+(my-.5)*.9;
-var cyA=Math.cos(ay),syA=Math.sin(ay),cxA=Math.cos(ax),sxA=Math.sin(ax);
-var proj=[];
-for(i=0;i<N;i++){var p=pts[i];
-var x=p.x*cyA-p.z*syA,z=p.x*syA+p.z*cyA,y=p.y*cxA-z*sxA;z=p.y*sxA+z*cxA;
-var sc=2.6/(2.6+z);
-proj.push({x:cx+x*R*sc,y:cy+y*R*sc,z:z,sc:sc,s:p.s});}
-// connecting lines for near neighbours (sampled, cheap)
-ctx.lineWidth=1;
-for(i=0;i<N;i+=3){var a=proj[i];
-for(var j=i+3;j<Math.min(i+40,N);j+=7){var b=proj[j],dx=a.x-b.x,dy=a.y-b.y,d=dx*dx+dy*dy;
-if(d<5200){ctx.strokeStyle='rgba(255,120,70,'+(0.16*(1-d/5200))+')';
-ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();}}}
-for(i=0;i<N;i++){var q=proj[i],al=.25+.75*((q.z+1)/2);
-ctx.fillStyle=q.s>.86?'rgba(255,176,46,'+al+')':'rgba(255,92,56,'+(al*.85)+')';
-ctx.beginPath();ctx.arc(q.x,q.y,(0.7+q.s*1.7)*q.sc,0,6.283);ctx.fill();}
-// orbit ring
-ctx.strokeStyle='rgba(255,176,46,.28)';ctx.lineWidth=1.2;ctx.beginPath();
-for(i=0;i<=90;i++){var a2=i/90*Math.PI*2,rx=Math.cos(a2)*1.32,rz=Math.sin(a2)*1.32,ry=Math.sin(a2)*.34;
-var x2=rx*cyA-rz*syA,z2=rx*syA+rz*cyA,y2=ry*cxA-z2*sxA;z2=ry*sxA+z2*cxA;
-var sc2=2.6/(2.6+z2),px=cx+x2*R*sc2,py=cy+y2*R*sc2;
-i?ctx.lineTo(px,py):ctx.moveTo(px,py);}
-ctx.stroke();
-requestAnimationFrame(frame);}
+  if(!running)return;
+  requestAnimationFrame(frame);
+  var t=clock.getElapsedTime();
+  mx+=(tx-mx)*.04;my+=(ty-my)*.04;
+  group.rotation.y=t*.16+mx*.55;
+  group.rotation.x=.28+my*.34+Math.sin(t*.35)*.05;
+  core.rotation.y=-t*.22;core.rotation.z=t*.09;
+  inner.rotation.y=t*.4;inner.rotation.x=t*.18;
+  ring1.rotation.z=t*.14;ring2.rotation.z=-t*.09;
+  var breathe=1+Math.sin(t*1.1)*.02;points.scale.set(breathe,breathe,breathe);
+  shards.forEach(function(sh){
+    sh.rotation.x=t*sh.userData.sp;sh.rotation.y=t*sh.userData.sp*1.3;
+    sh.position.y+=Math.sin(t*1.4+sh.userData.ph)*.0016;
+  });
+  var sy=scrollY||0;
+  cv.style.opacity=sy>innerHeight*.85?(innerWidth<700?.3:.42):(innerWidth<700?.62:1);
+  group.position.y=(innerWidth<700?1.55:.15)+Math.min(sy,900)*.0016;
+  renderer.render(scene,camera);
+}
 frame();
+// pause when tab hidden or far past the hero, so scrolling stays smooth
+function gate(){
+  var should=!document.hidden&&(scrollY||0)<innerHeight*2.2;
+  if(should&&!running){running=true;clock.getDelta();frame();}
+  else if(!should){running=false;}
+}
+document.addEventListener('visibilitychange',gate);
+addEventListener('scroll',gate,{passive:true});
+}).catch(function(){tryImport(i+1);});})(0);
+}
+if('requestIdleCallback' in window)requestIdleCallback(start,{timeout:1200});
+setTimeout(start,1400);
 })();
+</script>
+<script>
 // Portrait + card tilt
 function tilt(el,max){
 if(!el||matchMedia('(hover:none)').matches)return;
@@ -414,7 +553,7 @@ var cio=new IntersectionObserver(function(es){es.forEach(function(e){
 if(!e.isIntersecting)return;cio.unobserve(e.target);
 var to=+e.target.dataset.to,t0=performance.now();
 (function step(now){var k=Math.min(1,(now-t0)/1300);
-e.target.textContent=Math.round(to*(1-Math.pow(1-k,3)));
+e.target.textContent=Math.round(to*(0.65+0.35*(1-Math.pow(1-k,3))));
 if(k<1)requestAnimationFrame(step);})(t0);
 });},{threshold:.5});
 document.querySelectorAll('.count').forEach(function(c){cio.observe(c);});
