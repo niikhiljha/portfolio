@@ -9,7 +9,7 @@ Pure HTML, CSS and JS. No build step.
 Software Engineer. Backend, AI products and data systems.
 Graph RAG · LangGraph · MCP · FastAPI · AWS · Snowflake.
 
-Live products (12). Each card says in plain words what the product does,
+Live products (13). Each card says in plain words what the product does,
 gives a real life example and links to the live product:
 
 - [Zindagi AI](https://zindagi-ai.vercel.app/): a chat app that answers in your language and makes files for you
@@ -24,5 +24,6 @@ gives a real life example and links to the live product:
 - [ContextPack Lab](https://contextpack-lab.vercel.app): picks the most useful pieces to fit an AI's limited space
 - [SpecForge](https://specforge-rho.vercel.app): shows if a small helper model will make AI answers faster
 - [MetaScrub](https://metascrub-alpha.vercel.app): finds and removes hidden details in photos and files
+- [BatchForge](https://batchforge-zeta.vercel.app): see how many chat requests one GPU can handle before replies feel slow
 
 Connect: [GitHub](https://github.com/niikhiljha/) · [LinkedIn](https://www.linkedin.com/in/nikhil-jha-868379219)
